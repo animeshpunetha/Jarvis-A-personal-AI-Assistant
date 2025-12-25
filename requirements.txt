@@ -1,0 +1,10 @@
+SpeechRecognition
+pyttsx3
+google-genai
+psutil
+requests
+screen-brightness-control
+pycaw
+comtypes
+pyaudio
+pyperclip
